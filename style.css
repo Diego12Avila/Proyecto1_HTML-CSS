@@ -1,0 +1,91 @@
+:root {
+  --fuente-display: "Cinzel", Georgia, serif;
+  --fuente-cuerpo: "Inter", system-ui, -apple-system, sans-serif;
+  --fuente-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+body {
+  font-family: var(--fuente-cuerpo);
+}
+
+h1,
+h2,
+.tarjeta h3 {
+  font-family: var(--fuente-display);
+}
+
+.codigo,
+.meta {
+  font-family: var(--fuente-mono);
+}
+
+
+#cabecera-principal {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.95rem;
+  padding-inline: max(4vw, calc((100% - 1120px) / 2));
+  backdrop-filter: blur(12px);
+  background: color-mix(in srgb, var(--fondo) 85%, transparent);
+  border-bottom: 1px solid var(--borde);
+}
+
+#inicio{
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--texto);
+  text-decoration: none;
+  font-family: var(--fuente-display, inherit);
+  font-weight: 700;
+  font-size: clamp(1.05rem, 2.2vw, 1.35rem);
+  letter-spacing: 0.03em;
+}
+
+#icono {
+  color: var(--dorado, #facc15);
+  font-size: 1.15rem;
+}
+#barra-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.filtro {
+  color: var(--muted);
+  text-decoration: none;
+  font-family: var(--fuente-mono, monospace);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.42rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--borde);
+  background: var(--panel);
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+#barra-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.filtro {
+  color: var(--muted);
+  text-decoration: none;
+  font-family: var(--fuente-mono, monospace);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.42rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--borde);
+  background: var(--panel);
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
