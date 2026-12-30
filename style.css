@@ -1,11 +1,14 @@
 * {
 	margin: 0;
 	padding: 0;
-	box-sizing: border-box
+	box-sizing: border-box /*resset del css*/
 }
 
+html {
+  scroll-behavior: smooth; /* aqui hacemos que la subida sea mas lenta para no dañar la vista*/
+}
 
-:root {
+:root {   /*Colores de texto y fuentes*/
   --fuente-tema: "Cinzel", Georgia, serif;
   --fuente-cuerpo: "Inter", system-ui, -apple-system, sans-serif;
   --fuente-mono: "JetBrains Mono", ui-monospace, monospace;
@@ -15,10 +18,10 @@
   --primary-color:#0b1120;
   --secondary-color:#7dd3fc;
   --tertiary-color:#e6c46d;
-  --texto-color:#f4f9ff;
+  --texto-color:#f4f9ff; 
 }
 
-body { 
+body {  
   font-family: var(--fuente-tema);
   background-color: var(--primary-color);
   color: var(--texto-color)
@@ -26,7 +29,7 @@ body {
 
 
 
-#cabecera-principal {
+#cabecera-principal {   /* Referencia del header*/
   width: 100%;
   max-width: none;
   position: sticky;
@@ -61,7 +64,7 @@ body {
   font-size: 1.15rem;
 }
 
-#barra-filtros {
+#barra-filtros {    /*NAV*/
   display: flex;
   flex-wrap: wrap;
   gap: 0.45rem;
@@ -69,33 +72,28 @@ body {
 }
 
 .filtro {
-  color: var(--primary-color);
+  color: var(--tertiary-color);
   text-decoration: none;
-  font-family: var(--fuente-mono, monospace);
+  font-family: var(--fuente-tema);
   font-size: 0.85rem;
   font-weight: 600;
   padding: 0.42rem 0.85rem;
   border-radius: 999px;
-  border: 1px solid var(--secondary-color);
-  background: var(--primary-color);
+  background: transparent;
+  border: 1px solid transparent;
   transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
 }
 
-.filtro {
+.filtro:hover,
+.filtro:focus-visible {
+  border-color: var(--tertiary-color);
   color: var(--tertiary-color);
-  text-decoration: none;
-  font-family: var(--fuente-mono, monospace);
-  font-size: 0.85rem;
-  font-weight: 600;
-  padding: 0.42rem 0.85rem;
-  border-radius: 999px;
-  border: 1px solid var(--borde);
-  background: var(--panel);
-  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+  background: rgba(125, 211, 252, 0.1);
+  outline: none;
 }
  
 
-#contenido-principal{
+#contenido-principal{  /*AQUI EMPIEZA EL MAIN*/
 width: 90%;
 max-width: none;
 margin-inline:auto;
@@ -132,7 +130,8 @@ padding-inline: clamp(1.rem,3vw,3rem);
   letter-spacing: 0.03rem;
 }
 
-#kh1{
+#kh1,
+#kh2{  
   width: 100%;
   max-width: none;
   margin-top: 2.5rem;
@@ -140,7 +139,18 @@ padding-inline: clamp(1.rem,3vw,3rem);
   scroll-margin-top: 5.5rem;
 }
 
-#cabecera-kh1{
+#KH2{
+  margin-top: clamp(4.5rem, 8vw, 7rem);
+  scroll-margin-top: 9rem;
+}
+
+#kh1-opcionales,
+#kh2-opcionales {
+  margin-top: clamp(3rem, 6vw, 4.75rem);
+}
+
+#cabecera-kh1,
+#cabecera-kh2{
   width: 100%;
   min-width: 0;
   display: flex;
@@ -151,10 +161,11 @@ padding-inline: clamp(1.rem,3vw,3rem);
   padding-bottom: 0.65rem;
   margin-bottom: 1.5rem;
   border-bottom: 1px solid var(--secondary-color);
-  
+  margin-bottom: clamp(1.35rem, 2.5vw,2rem);
 }
 
-#titulo-kh1{
+#titulo-kh1,
+#titulo-kh2{
   margin: 0;
   min-width: 0;
   font-family: var(--fuente-tema);
@@ -162,46 +173,58 @@ padding-inline: clamp(1.rem,3vw,3rem);
   color: var(--texto-color);
 }
 
-#etiqueta-kh1{
-  font-family: var(--fuente-cuerpo);
+#etiqueta-kh1,
+#etiqueta-kh2{
+  font-family: var(--fuente-tema);
   font-size: 0.9rem;
   font-weight: 700;
   color: var(--tertiary-color);
 }
 
+
+
 #rejilla-kh1 > li,
-#rejilla-kh1-opcionales > li {
+#rejilla-kh1-opcionales > li,
+#rejilla-kh2 > li,
+#rejilla-kh2-opcionales > li {
   min-width: 0;
 }
 
 #rejilla-kh1,
-#rejilla-kh1-opcionales{
+#rejilla-kh1-opcionales,
+#rejilla-kh2,
+#rejilla-kh2-opcionales {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+  gap: 1.5rem;
+  align-items: stretch;
   width: 100%;
   list-style: none;
   margin: 0;
   padding: 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(210px ,1fr));
-  gap: 1.25rem; 
-  align-items: stretch;
-
 }
 
+
 #rejilla-kh1 article,
-#rejilla-kh1-opcionales article{
-height: 100%;
-padding: clamp(0.85rem,1.5vw,1.25rem);
-border-radius: 0.9rem;
-border: 1px solid var(--secondary-color);
-display: flex;
-flex-direction: column;
-justify-content: flex-start;
-gap:0.75rem;
-box-sizing: border-box;
+#rejilla-kh1-opcionales article,
+#rejilla-kh2 article,
+#rejilla-kh2-opcionales article {
+  height: 100%;
+  padding: clamp(1.1rem, 2vw, 1.65rem);
+  border-radius: 0.9rem;
+  border: 1px solid var(--secondary-color);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 0.75rem;
+  box-sizing: border-box;
+  text-transform: none;
 }
 
 #rejilla-kh1 figure,
-#rejilla-kh1-opcionales figure{
+#rejilla-kh1-opcionales figure,
+#rejilla-kh2 figure,
+#rejilla-kh2-opcionales figure{
 margin: 0;
 display: flex;
 flex-direction: column;
@@ -210,23 +233,28 @@ gap: 0.6rem;
 }
 
 #rejilla-kh1 img,
-#rejilla-kh1-opcionales img{
+#rejilla-kh1-opcionales img,
+#rejilla-kh2 img,
+#rejilla-kh2-opcionales img {
   width: 100%;
-  max-width: 210px;
-  height: 180px;
-object-fit: contain;
-display: block;
-}
+  max-width: 245px;
+  height: 215px;
+  object-fit: contain;
+  display: block;}
 
 #rejilla-kh1 figcaption,
-#rejilla-kh1-opcionales figcaption{
+#rejilla-kh1-opcionales figcaption,
+#rejilla-kh2 figcaption,
+#rejilla-kh2-opcionales figcaption{
   text-align: center;
   font-size: 0.85rem;
   color: var(--secondary-color);
 }
 
 #rejilla-kh1 h3,
-#rejilla-kh1-opcionales h4{
+#rejilla-kh2 h3,
+#rejilla-kh1-opcionales h4,
+#rejilla-kh2-opcionales h4{
   margin: 0;
   text-align: center;
   font-family: var(--fuente-tema);
@@ -234,19 +262,17 @@ display: block;
   color: var(--tertiary-color);
 }
 
-  
-
-  #kh1-opcionales {
-  margin-top: clamp(2.5rem, 5vw, 4.25rem);
-}
-
-#titulo-kh1-opcionales {
+#titulo-kh1-opcionales,
+ #titulo-kh2-opcionales{
   margin-bottom: clamp(1.25rem, 2.5vw, 2rem);
   letter-spacing: 0.04em;
+  text-transform: none;
 }
 
 #rejilla-kh1 p,
-#rejilla-kh1-opcionales p{
+#rejilla-kh1-opcionales p,
+#rejilla-kh2 p,
+#rejilla-kh2-opcionales p{
 margin: 0;
 text-align: center;
 font-family: var(--fuente-cuerpo);
@@ -257,7 +283,9 @@ color: var(--texto-color);
 }
 
 #rejilla-kh1 p + p,
-#rejilla-kh1-opcionales p + p {
+#rejilla-kh1-opcionales p + p, 
+#rejilla-kh2 p + p,
+#rejilla-kh2-opcionales p + p{
   margin-top: 0.65rem;
   padding-top: 0.65rem;
   border-top: 1px solid var(--secondary-color);
