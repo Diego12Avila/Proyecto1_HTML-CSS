@@ -144,13 +144,22 @@ padding-inline: clamp(1.rem,3vw,3rem);
   scroll-margin-top: 9rem;
 }
 
-#kh1-opcionales,
-#kh2-opcionales {
-  margin-top: clamp(3rem, 6vw, 4.75rem);
+#KH3 {
+  margin-top: clamp(7rem, 12vw, 11rem);
+  scroll-margin-top: 9rem;
 }
 
+#DDD {
+  margin-top: clamp(7rem, 12vw, 11rem);
+  scroll-margin-top: 9rem;
+}
+
+
+
 #cabecera-kh1,
-#cabecera-kh2{
+#cabecera-kh2,
+#cabecera-kh3,
+#cabecera-ddd{
   width: 100%;
   min-width: 0;
   display: flex;
@@ -165,7 +174,9 @@ padding-inline: clamp(1.rem,3vw,3rem);
 }
 
 #titulo-kh1,
-#titulo-kh2{
+#titulo-kh2,
+#titulo-kh3,
+#titulo-ddd{
   margin: 0;
   min-width: 0;
   font-family: var(--fuente-tema);
@@ -174,7 +185,9 @@ padding-inline: clamp(1.rem,3vw,3rem);
 }
 
 #etiqueta-kh1,
-#etiqueta-kh2{
+#etiqueta-kh2,
+#etiqueta-kh3,
+#etiqueta-ddd{
   font-family: var(--fuente-tema);
   font-size: 0.9rem;
   font-weight: 700;
@@ -186,14 +199,22 @@ padding-inline: clamp(1.rem,3vw,3rem);
 #rejilla-kh1 > li,
 #rejilla-kh1-opcionales > li,
 #rejilla-kh2 > li,
-#rejilla-kh2-opcionales > li {
+#rejilla-kh2-opcionales > li,
+#rejilla-kh3 > li,
+#rejilla-kh3-opcionales > li,
+#rejilla-ddd > li,
+#rejilla-ddd-opcionales > li {
   min-width: 0;
 }
 
 #rejilla-kh1,
 #rejilla-kh1-opcionales,
 #rejilla-kh2,
-#rejilla-kh2-opcionales {
+#rejilla-kh2-opcionales,
+#rejilla-kh3,
+#rejilla-kh3-opcionales,
+#rejilla-ddd,
+#rejilla-ddd-opcionales {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 1.5rem;
@@ -208,7 +229,11 @@ padding-inline: clamp(1.rem,3vw,3rem);
 #rejilla-kh1 article,
 #rejilla-kh1-opcionales article,
 #rejilla-kh2 article,
-#rejilla-kh2-opcionales article {
+#rejilla-kh2-opcionales article,
+ #rejilla-kh3 article,
+#rejilla-kh3-opcionales article,
+#rejilla-ddd article,
+#rejilla-ddd-opcionales article{
   height: 100%;
   min-height: 31rem;
   padding: clamp(1.1rem, 2vw, 1.65rem);
@@ -225,7 +250,11 @@ padding-inline: clamp(1.rem,3vw,3rem);
 #rejilla-kh1 figure,
 #rejilla-kh1-opcionales figure,
 #rejilla-kh2 figure,
-#rejilla-kh2-opcionales figure{
+#rejilla-kh2-opcionales figure,
+#rejilla-kh3 figure,
+#rejilla-kh3-opcionales figure,
+#rejilla-ddd figure,
+#rejilla-ddd-opcionales figure{
 margin: 0;
 display: flex;
 flex-direction: column;
@@ -236,7 +265,11 @@ gap: 0.6rem;
 #rejilla-kh1 img,
 #rejilla-kh1-opcionales img,
 #rejilla-kh2 img,
-#rejilla-kh2-opcionales img {
+#rejilla-kh2-opcionales img,
+#rejilla-kh3 img,
+#rejilla-kh3-opcionales img,
+#rejilla-ddd img,
+#rejilla-ddd-opcionales img {
   width: 100%;
   max-width: 245px;
   height: 215px;
@@ -246,7 +279,11 @@ gap: 0.6rem;
 #rejilla-kh1 figcaption,
 #rejilla-kh1-opcionales figcaption,
 #rejilla-kh2 figcaption,
-#rejilla-kh2-opcionales figcaption{
+#rejilla-kh2-opcionales figcaption,
+#rejilla-kh3 figcaption,
+#rejilla-kh3-opcionales figcaption,
+#rejilla-ddd figcaption,
+#rejilla-ddd-opcionales figcaption{
   text-align: center;
   font-size: 0.85rem;
   color: var(--secondary-color);
@@ -254,8 +291,12 @@ gap: 0.6rem;
 
 #rejilla-kh1 h3,
 #rejilla-kh2 h3,
+#rejilla-kh3 h3,
+#rejilla-ddd h3
 #rejilla-kh1-opcionales h4,
-#rejilla-kh2-opcionales h4{
+#rejilla-kh2-opcionales h4,
+#rejilla-kh3-opcionales h4,
+#rejilla-ddd-opcionales h4{
   margin: 0;
   text-align: center;
   font-family: var(--fuente-tema);
@@ -264,16 +305,31 @@ gap: 0.6rem;
 }
 
 #titulo-kh1-opcionales,
- #titulo-kh2-opcionales{
+ #titulo-kh2-opcionales,
+ #titulo-kh3-opcionales,
+ #titulo-ddd-opcionales{
   margin-bottom: clamp(1.25rem, 2.5vw, 2rem);
   letter-spacing: 0.04em;
   text-transform: none;
 }
 
+#kh1-opcionales,
+#kh2-opcionales,
+#kh3-opcionales,
+#ddd-opcionales{
+  margin-top: clamp(3rem, 6vw, 4.75rem);
+}
+
+
+
 #rejilla-kh1 p,
 #rejilla-kh1-opcionales p,
 #rejilla-kh2 p,
-#rejilla-kh2-opcionales p{
+#rejilla-kh2-opcionales p,
+#rejilla-kh3 p,
+#rejilla-kh3-opcionales p,
+#rejilla-ddd p,
+#rejilla-ddd-opcionales p{
 margin: 0;
 text-align: center;
 font-family: var(--fuente-cuerpo);
@@ -286,7 +342,11 @@ color: var(--texto-color);
 #rejilla-kh1 p + p,
 #rejilla-kh1-opcionales p + p, 
 #rejilla-kh2 p + p,
-#rejilla-kh2-opcionales p + p{
+#rejilla-kh2-opcionales p + p,
+#rejilla-kh3 p + p,
+#rejilla-kh3-opcionales p + p,
+#rejilla-ddd p + p,
+#rejilla-ddd-opcionales p + p{
   margin-top: 0.65rem;
   padding-top: 0.65rem;
   border-top: 1px solid var(--secondary-color);
