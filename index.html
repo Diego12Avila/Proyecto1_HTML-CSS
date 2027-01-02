@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="UTF-8">
@@ -16,314 +16,302 @@
   <link rel="icon" type="image/png" href="assets/Cadena_del_Reino_KH1.png">
 </head>
 
-<!--Head con todos los metadatos y los links necesarios -->
+<body id="top">
+  <header id="cabecera-principal">
+    <a id="inicio" href="#top" aria-label="Archivo de LLaves Espada - inicio">
+      <span id="icono" class="icono-estrella" aria-hidden="true">✦</span>
+      <span id="titulo-inicio-texto">Archivo de Llaves Espada</span>
+    </a>
 
+    <nav id="barra-filtros" aria-label="Filtrar secciones">
+      <input type="checkbox" id="toggle-filtros" hidden />
+      <label for="toggle-filtros" id="etiqueta-toggle-filtros">
+        <span class="icono-estrella" aria-hidden="true">✦</span>
+      </label>
+      <a id="enlace-kh1" class="filtro" href="#KH1">KH1</a>
+      <a id="enlace-kh2" class="filtro" href="#KH2">KH2</a>
+      <a id="enlace-kh3" class="filtro" href="#KH3">KH3</a>
+      <a id="enlace-ddd" class="filtro" href="#DDD">DDD</a>
+      <a id="enlace-bbs" class="filtro" href="#BBS">BBS</a>
+    </nav>
+  </header>
 
+  <main id="contenido-principal">
+    <section id="intro-galeria" aria-labelledby="titulo-principal">
+      <p id="texto-intro">
+        Un recorrido visual por las Llaves Espada más icónicas de la saga
+        Kingdom Hearts.
+      </p>
+      <p id="subtexto-intro">
+        Explora cada entrega y descubre su origen, forma y
+        detalles principales aqui en
+      </p>
+      <h1 id="titulo-principal">Kingdom Hearts keys</h1>
+    </section>
 
-<header id="cabecera-principal">
-
-  <!--Cabecera junto con su herramienta nav-->
-
-
-  <a id="inicio" href="#top" aria-label="Archivo de LLaves Espada - inicio">
-    <span id="icono " aria-hidden="true">✦</span>
-    <span id="-texto">Archivo de Llaves Espada</span>
-  </a>
-
-  <nav id="barra-filtros" aria-label="Filtrar por entrega de Kingdom Hearts">
-    <a id="filtro-inicio" class="filtro filtro--activo" href="#top">inicio</a>
-    <a id="filtro-kh1" class="filtro" href="#titulo-principal">KH1</a>
-    <a id="filtro-kh2" class="filtro" href="#KH2">KH2</a>
-    <a id="filtro-kh3" class="filtro" href="#KH3">KH3</a>
-    <a id="filtro-ddd" class="filtro" href="#DDD">DDD</a>
-    <a id="filtro-bbs" class="filtro" href="#bbs">BBS</a>
-    <a id="filtro-Riku" class="filtro" href="#Riku">Riku</a>
-
-  </nav>
-</header>
-
-<body>
-  <hero id="pesentación">
-    <main id="contenido-principal">
-      <section id="intro-galeria" arial aria-labelledby="titulo-principal">
-        <p id="texto-intro">
-          Un recorrido visual por las Llaves Espada más icónicas de la saga
-          Kingdom Hearts. </p>
-        <p>Explora cada entrega y descubre su origen, forma y
-          detalles principales aqui en
-        </p>
-        <h1 id="titulo-principal">Kingdom Hearts keys</h1>
-      </section>
-  </hero>
-
-  <section id="KH1" aria-labelledby="titulo-kh1">
-    <header id="cabecera-kh1">
-      <h2 id="titulo-kh1">Kingdom Hearts I</h2>
-      <span id="etiqueta-kh1">KH1</span>
-    </header>
-    <ul id="rejilla-kh1">
-
-      <li>
-        <article id="tarjeta-espada-de-madera" aria-labelledby="nombre-espada-de-madera">
-          <figure id="figura-espada-de-madera">
-            <img id="img-espada-de-madera" src="assets/Espada_de_MaderaKH1.png"
-              alt="Espada de Madera de Kingdom Hearts I" loading="lazy" />
-            <figcaption id="origen-espada-de-madera">KH1 · Islas del Destino</figcaption>
-          </figure>
-          <h3 id="nombre-espada-de-madera">Espada de Madera</h3>
-          <p id="desc-espada-de-madera">Arma inicial de entrenamiento de Sora antes de recibir la Llave Espada.</p>
-          <p id="detalle-espada-de-madera"><strong>Detalles:</strong> alcance corto, sin magia ni bonificación de PM;
-            solo útil al inicio.</p>
-        </article>
-      </li>
-
-      <li>
-        <article id="tarjeta-cadena-del-reino" aria-labelledby="nombre-cadena-del-reino">
-          <figure id="figura-cadena-del-reino">
-            <img id="img-cadena-del-reino" src="assets/Cadena_del_Reino_KH1.png"
-              alt="Llave Espada Cadena del Reino de Kingdom Hearts I" loading="lazy" />
-            <figcaption id="origen-cadena-del-reino">KH1 · Islas del Destino</figcaption>
-          </figure>
-          <h3 id="nombre-cadena-del-reino">Cadena del Reino</h3>
-          <p id="desc-cadena-del-reino">La obtienes al principio en las Islas del Destino (la llave base de Sora).</p>
-          <p id="detalle-cadena-del-reino"><strong>Detalles:</strong> perfil equilibrado en ataque y magia; fiabilidad
-            constante durante toda la partida.</p>
-        </article>
-      </li>
-
-      <li>
-        <article id="tarjeta-artesana" aria-labelledby="nombre-artesana">
-          <figure id="figura-artesana">
-            <img id="img-artesana" src="assets/Artesana_KH1.png" alt="Llave Espada Artesana de Kingdom Hearts I"
-              loading="lazy" />
-            <figcaption id="origen-artesana">KH1 · Selva Profunda</figcaption>
-          </figure>
-          <h3 id="nombre-artesana">Artesana</h3>
-          <p id="desc-artesana">Al cerrar la cerradura de Selva Profunda (mundo de Tarzán).</p>
-          <p id="detalle-artesana"><strong>Detalles:</strong> enfoque de apoyo mágico temprano con buen ritmo para
-            hechizos.</p>
-        </article>
-      </li>
-
-      <li>
-        <article id="tarjeta-tres-deseos" aria-labelledby="nombre-tres-deseos">
-          <figure id="figura-tres-deseos">
-            <img id="img-tres-deseos" src="assets/Tres_DeseosKH1.png" alt="Llave Espada Tres Deseos de Kingdom Hearts I"
-              loading="lazy" />
-            <figcaption id="origen-tres-deseos">KH1 · Agrabah</figcaption>
-          </figure>
-          <h3 id="nombre-tres-deseos">Tres Deseos</h3>
-          <p id="desc-tres-deseos">En Agrabah (mundo de Aladdín), al derrotar a Jafar.</p>
-          <p id="detalle-tres-deseos"><strong>Detalles:</strong> salto notable en fuerza física y remates para el tramo
-            medio.</p>
-        </article>
-      </li>
-
-      <li>
-        <article id="tarjeta-joya-de-mar" aria-labelledby="nombre-joya-de-mar">
-          <figure id="figura-joya-de-mar">
-            <img id="img-joya-de-mar" src="assets/Joya_de_Mar_KH1.png"
-              alt="Llave Espada Joya de Mar de Kingdom Hearts I" loading="lazy" />
-            <figcaption id="origen-joya-de-mar">KH1 · Atlántica</figcaption>
-          </figure>
-          <h3 id="nombre-joya-de-mar">Joya del Mar</h3>
-          <p id="desc-joya-de-mar">Te la entrega Ariel en Atlántica.</p>
-          <p id="detalle-joya-de-mar"><strong>Detalles:</strong> prioriza el poder mágico y la reserva de PM frente al
-            golpe directo.</p>
-        </article>
-      </li>
-
-      <li>
-        <article id="tarjeta-calabaza-macabra" aria-labelledby="nombre-calabaza-macabra">
-          <figure id="figura-calabaza-macabra">
-            <img id="img-calabaza-macabra" src="assets/Calabaza_Macabra_KH1.png"
-              alt="Llave Espada Calabaza Macabra de Kingdom Hearts I" loading="lazy" />
-            <figcaption id="origen-calabaza-macabra">KH1 · Ciudad de Halloween</figcaption>
-          </figure>
-          <h3 id="nombre-calabaza-macabra">Calabaza Macabra</h3>
-          <p id="desc-calabaza-macabra">Al completar Ciudad de Halloween.</p>
-          <p id="detalle-calabaza-macabra"><strong>Detalles:</strong> orientada a golpes críticos y combos agresivos en
-            grupos.</p>
-        </article>
-      </li>
-
-      <li>
-        <article id="tarjeta-arpa-de-hada" aria-labelledby="nombre-arpa-de-hada">
-          <figure id="figura-arpa-de-hada">
-            <img id="img-arpa-de-hada" src="assets/Arpa_de_Hada_KH1.png"
-              alt="Llave Espada Arpa de Hada de Kingdom Hearts I" loading="lazy" />
-            <figcaption id="origen-arpa-de-hada">KH1 · País de Nunca Jamás</figcaption>
-          </figure>
-          <h3 id="nombre-arpa-de-hada">Arpa de Hada</h3>
-          <p id="desc-arpa-de-hada">Al cerrar la cerradura del País de Nunca Jamás (mundo de Peter Pan).</p>
-          <p id="detalle-arpa-de-hada"><strong>Detalles:</strong> potencia la frecuencia de caídas de esferas/objetos y
-            el soporte mágico.</p>
-        </article>
-      </li>
-
-      <li>
-        <article id="tarjeta-estrella-fugaz" aria-labelledby="nombre-estrella-fugaz">
-          <figure id="figura-estrella-fugaz">
-            <img id="img-estrella-fugaz" src="assets/Estrella_Fugaz_KH1.png"
-              alt="Llave Espada Estrella Fugaz de Kingdom Hearts I" loading="lazy" />
-            <figcaption id="origen-estrella-fugaz">KH1 · Ciudad de Paso</figcaption>
-          </figure>
-          <h3 id="nombre-estrella-fugaz">Estrella Fugaz</h3>
-          <p id="desc-estrella-fugaz">Te la da Geppetto en Ciudad de Paso tras pasar Monstruo.</p>
-          <p id="detalle-estrella-fugaz"><strong>Detalles:</strong> equilibrada con buen aporte a PM para encadenar
-            magias.</p>
-        </article>
-      </li>
-
-      <li>
-        <article id="tarjeta-prometida" aria-labelledby="nombre-prometida">
-          <figure id="figura-prometida">
-            <img id="img-prometida" src="assets/Prometida_KH1.png" alt="Llave Espada Prometida de Kingdom Hearts I"
-              loading="lazy" />
-            <figcaption id="origen-prometida">KH1 · Ciudad de Paso</figcaption>
-          </figure>
-          <h3 id="nombre-prometida">Prometida</h3>
-          <p id="desc-prometida">Hablando con Kairi tras el tramo de Bastión Hueco / rescate en Ciudad de Paso (canal
-            secreto).</p>
-          <p id="detalle-prometida"><strong>Detalles:</strong> fuerte enfoque mágico y de PM; ideal para builds de
-            hechizos en el tramo final.</p>
-        </article>
-      </li>
-
-      <li>
-        <article id="tarjeta-recuerdo-lejano" aria-labelledby="nombre-recuerdo-lejano">
-          <figure id="figura-recuerdo-lejano">
-            <img id="img-recuerdo-lejano" src="assets/Recuerdo_Lejanos_KH1.png"
-              alt="Llave Espada Recuerdo Lejano de Kingdom Hearts I" loading="lazy" />
-            <figcaption id="origen-recuerdo-lejano">KH1 · Bastión Hueco</figcaption>
-          </figure>
-          <h3 id="nombre-recuerdo-lejano">Recuerdos Lejanos</h3>
-          <p id="desc-recuerdo-lejano">En un cofre en la sala de Bastión Hueco tras derrotar a Riku-Ansem.</p>
-          <p id="detalle-recuerdo-lejano"><strong>Detalles:</strong> contraparte ofensiva de Prometida; destaca en daño
-            físico y combos largos.</p>
-        </article>
-      </li>
-    </ul>
-
-    <section id="kh1-opcionales" aria-labelledby="titulo-kh1-opcionales">
-      <h3 id="titulo-kh1-opcionales">Opcionales, requisitos y Final Mix</h3>
-
-      <ul id="rejilla-kh1-opcionales">
+    <section id="KH1" aria-labelledby="titulo-kh1">
+      <header id="cabecera-kh1">
+        <h2 id="titulo-kh1">Kingdom Hearts I</h2>
+        <span id="etiqueta-kh1">KH1</span>
+      </header>
+      <ul id="rejilla-kh1">
         <li>
-          <article id="tarjeta-ultimo-recurso" aria-labelledby="nombre-ultimo-recurso">
-            <figure id="figura-ultimo-recurso">
-              <img id="img-ultimo-recurso" src="assets/Ultimo_Recurso_KH1.png"
-                alt="Llave Espada Último Recurso de Kingdom Hearts I" loading="lazy" />
-              <figcaption id="origen-ultimo-recurso">País de las Maravillas</figcaption>
+          <article id="tarjeta-espada-de-madera" aria-labelledby="nombre-espada-de-madera">
+            <figure id="figura-espada-de-madera">
+              <img id="img-espada-de-madera" src="assets/Espada_de_MaderaKH1.png"
+                alt="Espada de Madera de Kingdom Hearts I" loading="lazy" />
+              <figcaption id="origen-espada-de-madera">KH1 · Islas del Destino</figcaption>
             </figure>
-            <h4 id="nombre-ultimo-recurso">Último Recurso</h4>
-            <p id="desc-ultimo-recurso">Cofre en el País de las Maravillas (requiere Trío Blanco, por lo que suele caer
-              tarde).</p>
-            <p id="detalle-ultimo-recurso"><strong>Detalles:</strong> alternativa tardía muy sólida con buen empuje
-              físico y mágico.</p>
-          </article>
+            <h3 id="nombre-espada-de-madera">Espada de Madera</h3>
+            <p id="desc-espada-de-madera">Arma inicial de entrenamiento de Sora antes de recibir la Llave Espada.</p>
+            <p id="detalle-espada-de-madera"><strong>Detalles:</strong> alcance corto, sin magia ni bonificación de PM;
+              solo útil al inicio.</p>
           </article>
         </li>
 
         <li>
-          <article id="tarjeta-examinadora" aria-labelledby="nombre-examinadora">
-            <figure id="figura-examinadora">
-              <img id="img-examinadora" src="assets/Examinadora_KH1.png"
-                alt="Llave Espada Examinadora de Kingdom Hearts I" loading="lazy" />
-              <figcaption id="origen-examinadora">Ciudad de Paso</figcaption>
+          <article id="tarjeta-cadena-del-reino" aria-labelledby="nombre-cadena-del-reino">
+            <figure id="figura-cadena-del-reino">
+              <img id="img-cadena-del-reino" src="assets/Cadena_del_Reino_KH1.png"
+                alt="Llave Espada Cadena del Reino de Kingdom Hearts I" loading="lazy" />
+              <figcaption id="origen-cadena-del-reino">KH1 · Islas del Destino</figcaption>
             </figure>
-            <h4 id="nombre-examinadora">Examinadora</h4>
-            <p id="desc-examinadora">Te la da Merlín en Ciudad de Paso al cumplir sus requisitos de magias/invocaciones.
-            </p>
-            <p id="detalle-examinadora"><strong>Detalles:</strong> pensada para potenciar el repertorio mágico y las
-              invocaciones.</p>
+            <h3 id="nombre-cadena-del-reino">Cadena del Reino</h3>
+            <p id="desc-cadena-del-reino">La obtienes al principio en las Islas del Destino (la llave base de Sora).</p>
+            <p id="detalle-cadena-del-reino"><strong>Detalles:</strong> perfil equilibrado en ataque y magia; fiabilidad
+              constante durante toda la partida.</p>
           </article>
         </li>
 
         <li>
-          <article id="tarjeta-acero-chocobo" aria-labelledby="nombre-acero-chocobo">
-            <figure id="figura-acero-chocobo">
-              <img id="img-acero-chocobo" src="assets/Acero_Chocobo_KH1.png"
-                alt="Llave Espada Acero Chocobo de Kingdom Hearts I" loading="lazy" />
-              <figcaption id="origen-acero-chocobo">Coliseo del Olimpo</figcaption>
-            </figure>
-            <h4 id="nombre-acero-chocobo">Acero Chocobo</h4>
-            <p id="desc-acero-chocobo">Llave ligada a copas y desafíos del Coliseo del Olimpo según versión/copa.</p>
-            <p id="detalle-acero-chocobo"><strong>Detalles:</strong> excelente alcance físico para limpiar oleadas y
-              mantener distancia.</p>
-          </article>
-        </li>
-
-        <li>
-          <article id="tarjeta-heroica" aria-labelledby="nombre-heroica">
-            <figure id="figura-heroica">
-              <img id="img-heroica" src="assets/Heroica_KH1.png" alt="Llave Espada Heroica de Kingdom Hearts I"
+          <article id="tarjeta-artesana" aria-labelledby="nombre-artesana">
+            <figure id="figura-artesana">
+              <img id="img-artesana" src="assets/Artesana_KH1.png" alt="Llave Espada Artesana de Kingdom Hearts I"
                 loading="lazy" />
-              <figcaption id="origen-heroica">Coliseo del Olimpo</figcaption>
+              <figcaption id="origen-artesana">KH1 · Selva Profunda</figcaption>
             </figure>
-            <h4 id="nombre-heroica">Heroica</h4>
-            <p id="desc-heroica">Llave ligada a copas y desafíos del Coliseo del Olimpo según versión/copa.</p>
-            <p id="detalle-heroica"><strong>Detalles:</strong> perfil contundente enfocado en presión cuerpo a cuerpo y
-              torneos.</p>
+            <h3 id="nombre-artesana">Artesana</h3>
+            <p id="desc-artesana">Al cerrar la cerradura de Selva Profunda (mundo de Tarzán).</p>
+            <p id="detalle-artesana"><strong>Detalles:</strong> enfoque de apoyo mágico temprano con buen ritmo para
+              hechizos.</p>
           </article>
         </li>
 
         <li>
-          <article id="tarjeta-la-rosa" aria-labelledby="nombre-la-rosa">
-            <figure id="figura-la-rosa">
-              <img id="img-la-rosa" src="assets/La_Rosa_KH.png" alt="Llave Espada La Rosa de Kingdom Hearts I"
+          <article id="tarjeta-tres-deseos" aria-labelledby="nombre-tres-deseos">
+            <figure id="figura-tres-deseos">
+              <img id="img-tres-deseos" src="assets/Tres_DeseosKH1.png" alt="Llave Espada Tres Deseos de Kingdom Hearts I"
                 loading="lazy" />
-              <figcaption id="origen-la-rosa">Coliseo del Olimpo · Final Mix</figcaption>
+              <figcaption id="origen-tres-deseos">KH1 · Agrabah</figcaption>
             </figure>
-            <h4 id="nombre-la-rosa">La Rosa</h4>
-            <p id="desc-la-rosa">Recompensa de la Copa Hades en el Coliseo del Olimpo (Final Mix).</p>
-            <p id="detalle-la-rosa"><strong>Detalles:</strong> gran empuje ofensivo y crítico para rematar las copas
-              tardías.</p>
-          </article>
-        </li>
-
-
-        <li>
-          <article id="tarjeta-fulgor-serafico" aria-labelledby="nombre-fulgor-serafico">
-            <figure id="figura-fulgor-serafico">
-              <img id="img-fulgor-serafico" src="assets/Fulgor_Seráfico_KH1.png"
-                alt="Llave Espada Fulgor Seráfico de Kingdom Hearts I" loading="lazy" />
-              <figcaption id="origen-fulgor-serafico">Coliseo del Olimpo · Final Mix</figcaption>
-            </figure>
-            <h4 id="nombre-fulgor-serafico">Fulgor Seráfico</h4>
-            <p id="desc-fulgor-serafico">Llave ligada a copas y desafíos del Coliseo del Olimpo según versión/copa.</p>
-            <p id="detalle-fulgor-serafico"><strong>Detalles:</strong> variante de Final Mix con gran peso mágico y de
-              control.</p>
+            <h3 id="nombre-tres-deseos">Tres Deseos</h3>
+            <p id="desc-tres-deseos">En Agrabah (mundo de Aladdín), al derrotar a Jafar.</p>
+            <p id="detalle-tres-deseos"><strong>Detalles:</strong> salto notable en fuerza física y remates para el tramo
+              medio.</p>
           </article>
         </li>
 
         <li>
-          <article id="tarjeta-arma-artema" aria-labelledby="nombre-arma-artema">
-            <figure id="figura-arma-artema">
-              <img id="img-arma-artema" src="assets/Arma_Artema_KH1.png"
-                alt="Llave Espada Arma Artema de Kingdom Hearts I" loading="lazy" />
-              <figcaption id="origen-arma-artema">Ciudad de Paso · Síntesis</figcaption>
+          <article id="tarjeta-joya-de-mar" aria-labelledby="nombre-joya-de-mar">
+            <figure id="figura-joya-de-mar">
+              <img id="img-joya-de-mar" src="assets/Joya_de_Mar_KH1.png"
+                alt="Llave Espada Joya de Mar de Kingdom Hearts I" loading="lazy" />
+              <figcaption id="origen-joya-de-mar">KH1 · Atlántica</figcaption>
             </figure>
-            <h4 id="nombre-arma-artema">Arma Artema</h4>
-            <p id="desc-arma-artema">Se sintetiza en la tienda Moguri de Ciudad de Paso tras completar el resto de
-              recetas/requisitos del taller.</p>
-            <p id="detalle-arma-artema"><strong>Detalles:</strong> máxima estadística global, +2 PM y alcance superior
-              para el endgame.</p>
+            <h3 id="nombre-joya-de-mar">Joya del Mar</h3>
+            <p id="desc-joya-de-mar">Te la entrega Ariel en Atlántica.</p>
+            <p id="detalle-joya-de-mar"><strong>Detalles:</strong> prioriza el poder mágico y la reserva de PM frente al
+              golpe directo.</p>
+          </article>
+        </li>
+
+        <li>
+          <article id="tarjeta-calabaza-macabra" aria-labelledby="nombre-calabaza-macabra">
+            <figure id="figura-calabaza-macabra">
+              <img id="img-calabaza-macabra" src="assets/Calabaza_Macabra_KH1.png"
+                alt="Llave Espada Calabaza Macabra de Kingdom Hearts I" loading="lazy" />
+              <figcaption id="origen-calabaza-macabra">KH1 · Ciudad de Halloween</figcaption>
+            </figure>
+            <h3 id="nombre-calabaza-macabra">Calabaza Macabra</h3>
+            <p id="desc-calabaza-macabra">Al completar Ciudad de Halloween.</p>
+            <p id="detalle-calabaza-macabra"><strong>Detalles:</strong> orientada a golpes críticos y combos agresivos en
+              grupos.</p>
+          </article>
+        </li>
+
+        <li>
+          <article id="tarjeta-arpa-de-hada" aria-labelledby="nombre-arpa-de-hada">
+            <figure id="figura-arpa-de-hada">
+              <img id="img-arpa-de-hada" src="assets/Arpa_de_Hada_KH1.png"
+                alt="Llave Espada Arpa de Hada de Kingdom Hearts I" loading="lazy" />
+              <figcaption id="origen-arpa-de-hada">KH1 · País de Nunca Jamás</figcaption>
+            </figure>
+            <h3 id="nombre-arpa-de-hada">Arpa de Hada</h3>
+            <p id="desc-arpa-de-hada">Al cerrar la cerradura del País de Nunca Jamás (mundo de Peter Pan).</p>
+            <p id="detalle-arpa-de-hada"><strong>Detalles:</strong> potencia la frecuencia de caídas de esferas/objetos y
+              el soporte mágico.</p>
+          </article>
+        </li>
+
+        <li>
+          <article id="tarjeta-estrella-fugaz" aria-labelledby="nombre-estrella-fugaz">
+            <figure id="figura-estrella-fugaz">
+              <img id="img-estrella-fugaz" src="assets/Estrella_Fugaz_KH1.png"
+                alt="Llave Espada Estrella Fugaz de Kingdom Hearts I" loading="lazy" />
+              <figcaption id="origen-estrella-fugaz">KH1 · Ciudad de Paso</figcaption>
+            </figure>
+            <h3 id="nombre-estrella-fugaz">Estrella Fugaz</h3>
+            <p id="desc-estrella-fugaz">Te la da Geppetto en Ciudad de Paso tras pasar Monstruo.</p>
+            <p id="detalle-estrella-fugaz"><strong>Detalles:</strong> equilibrada con buen aporte a PM para encadenar
+              magias.</p>
+          </article>
+        </li>
+
+        <li>
+          <article id="tarjeta-prometida" aria-labelledby="nombre-prometida">
+            <figure id="figura-prometida">
+              <img id="img-prometida" src="assets/Prometida_KH1.png" alt="Llave Espada Prometida de Kingdom Hearts I"
+                loading="lazy" />
+              <figcaption id="origen-prometida">KH1 · Ciudad de Paso</figcaption>
+            </figure>
+            <h3 id="nombre-prometida">Prometida</h3>
+            <p id="desc-prometida">Hablando con Kairi tras el tramo de Bastión Hueco / rescate en Ciudad de Paso (canal
+              secreto).</p>
+            <p id="detalle-prometida"><strong>Detalles:</strong> fuerte enfoque mágico y de PM; ideal para builds de
+              hechizos en el tramo final.</p>
+          </article>
+        </li>
+
+        <li>
+          <article id="tarjeta-recuerdo-lejano" aria-labelledby="nombre-recuerdo-lejano">
+            <figure id="figura-recuerdo-lejano">
+              <img id="img-recuerdo-lejano" src="assets/Recuerdo_Lejanos_KH1.png"
+                alt="Llave Espada Recuerdo Lejano de Kingdom Hearts I" loading="lazy" />
+              <figcaption id="origen-recuerdo-lejano">KH1 · Bastión Hueco</figcaption>
+            </figure>
+            <h3 id="nombre-recuerdo-lejano">Recuerdos Lejanos</h3>
+            <p id="desc-recuerdo-lejano">En un cofre en la sala de Bastión Hueco tras derrotar a Riku-Ansem.</p>
+            <p id="detalle-recuerdo-lejano"><strong>Detalles:</strong> contraparte ofensiva de Prometida; destaca en daño
+              físico y combos largos.</p>
           </article>
         </li>
       </ul>
+
+      <section id="kh1-opcionales" aria-labelledby="titulo-kh1-opcionales">
+        <h3 id="titulo-kh1-opcionales">Opcionales, requisitos y Final Mix</h3>
+
+        <ul id="rejilla-kh1-opcionales">
+          <li>
+            <article id="tarjeta-ultimo-recurso" aria-labelledby="nombre-ultimo-recurso">
+              <figure id="figura-ultimo-recurso">
+                <img id="img-ultimo-recurso" src="assets/Ultimo_Recurso_KH1.png"
+                  alt="Llave Espada Último Recurso de Kingdom Hearts I" loading="lazy" />
+                <figcaption id="origen-ultimo-recurso">País de las Maravillas</figcaption>
+              </figure>
+              <h4 id="nombre-ultimo-recurso">Último Recurso</h4>
+              <p id="desc-ultimo-recurso">Cofre en el País de las Maravillas (requiere Trío Blanco, por lo que suele caer
+                tarde).</p>
+              <p id="detalle-ultimo-recurso"><strong>Detalles:</strong> alternativa tardía muy sólida con buen empuje
+                físico y mágico.</p>
+            </article>
+          </li>
+
+          <li>
+            <article id="tarjeta-examinadora" aria-labelledby="nombre-examinadora">
+              <figure id="figura-examinadora">
+                <img id="img-examinadora" src="assets/Examinadora_KH1.png"
+                  alt="Llave Espada Examinadora de Kingdom Hearts I" loading="lazy" />
+                <figcaption id="origen-examinadora">Ciudad de Paso</figcaption>
+              </figure>
+              <h4 id="nombre-examinadora">Examinadora</h4>
+              <p id="desc-examinadora">Te la da Merlín en Ciudad de Paso al cumplir sus requisitos de magias/invocaciones.
+              </p>
+              <p id="detalle-examinadora"><strong>Detalles:</strong> pensada para potenciar el repertorio mágico y las
+                invocaciones.</p>
+            </article>
+          </li>
+
+          <li>
+            <article id="tarjeta-acero-chocobo" aria-labelledby="nombre-acero-chocobo">
+              <figure id="figura-acero-chocobo">
+                <img id="img-acero-chocobo" src="assets/Acero_Chocobo_KH1.png"
+                  alt="Llave Espada Acero Chocobo de Kingdom Hearts I" loading="lazy" />
+                <figcaption id="origen-acero-chocobo">Coliseo del Olimpo</figcaption>
+              </figure>
+              <h4 id="nombre-acero-chocobo">Acero Chocobo</h4>
+              <p id="desc-acero-chocobo">Llave ligada a copas y desafíos del Coliseo del Olimpo según versión/copa.</p>
+              <p id="detalle-acero-chocobo"><strong>Detalles:</strong> excelente alcance físico para limpiar oleadas y
+                mantener distancia.</p>
+            </article>
+          </li>
+
+          <li>
+            <article id="tarjeta-heroica" aria-labelledby="nombre-heroica">
+              <figure id="figura-heroica">
+                <img id="img-heroica" src="assets/Heroica_KH1.png" alt="Llave Espada Heroica de Kingdom Hearts I"
+                  loading="lazy" />
+                <figcaption id="origen-heroica">Coliseo del Olimpo</figcaption>
+              </figure>
+              <h4 id="nombre-heroica">Heroica</h4>
+              <p id="desc-heroica">Llave ligada a copas y desafíos del Coliseo del Olimpo según versión/copa.</p>
+              <p id="detalle-heroica"><strong>Detalles:</strong> perfil contundente enfocado en presión cuerpo a cuerpo y
+                torneos.</p>
+            </article>
+          </li>
+
+          <li>
+            <article id="tarjeta-la-rosa" aria-labelledby="nombre-la-rosa">
+              <figure id="figura-la-rosa">
+                <img id="img-la-rosa" src="assets/La_Rosa_KH.png" alt="Llave Espada La Rosa de Kingdom Hearts I"
+                  loading="lazy" />
+                <figcaption id="origen-la-rosa">Coliseo del Olimpo · Final Mix</figcaption>
+              </figure>
+              <h4 id="nombre-la-rosa">La Rosa</h4>
+              <p id="desc-la-rosa">Recompensa de la Copa Hades en el Coliseo del Olimpo (Final Mix).</p>
+              <p id="detalle-la-rosa"><strong>Detalles:</strong> gran empuje ofensivo y crítico para rematar las copas
+                tardías.</p>
+            </article>
+          </li>
+
+          <li>
+            <article id="tarjeta-fulgor-serafico" aria-labelledby="nombre-fulgor-serafico">
+              <figure id="figura-fulgor-serafico">
+                <img id="img-fulgor-serafico" src="assets/Fulgor_Seráfico_KH1.png"
+                  alt="Llave Espada Fulgor Seráfico de Kingdom Hearts I" loading="lazy" />
+                <figcaption id="origen-fulgor-serafico">Coliseo del Olimpo · Final Mix</figcaption>
+              </figure>
+              <h4 id="nombre-fulgor-serafico">Fulgor Seráfico</h4>
+              <p id="desc-fulgor-serafico">Llave ligada a copas y desafíos del Coliseo del Olimpo según versión/copa.</p>
+              <p id="detalle-fulgor-serafico"><strong>Detalles:</strong> variante de Final Mix con gran peso mágico y de
+                control.</p>
+            </article>
+          </li>
+
+          <li>
+            <article id="tarjeta-arma-artema" aria-labelledby="nombre-arma-artema">
+              <figure id="figura-arma-artema">
+                <img id="img-arma-artema" src="assets/Arma_Artema_KH1.png"
+                  alt="Llave Espada Arma Artema de Kingdom Hearts I" loading="lazy" />
+                <figcaption id="origen-arma-artema">Ciudad de Paso · Síntesis</figcaption>
+              </figure>
+              <h4 id="nombre-arma-artema">Arma Artema</h4>
+              <p id="desc-arma-artema">Se sintetiza en la tienda Moguri de Ciudad de Paso tras completar el resto de
+                recetas/requisitos del taller.</p>
+              <p id="detalle-arma-artema"><strong>Detalles:</strong> máxima estadística global, +2 PM y alcance superior
+                para el endgame.</p>
+            </article>
+          </li>
+        </ul>
+      </section>
     </section>
 
     <!--EMPEZAMOS KH2-->
-
-
     <section id="KH2" aria-labelledby="titulo-kh2">
       <header id="cabecera-kh2">
         <h2 id="titulo-kh2">Kingdom Hearts II</h2>
         <span id="etiqueta-kh2">KH2</span>
       </header>
       <ul id="rejilla-kh2">
-
         <li>
           <article id="tarjeta-kh2-alma-de-guardian" aria-labelledby="nombre-kh2-alma-de-guardian">
             <figure id="figura-kh2-alma-de-guardian">
@@ -601,7 +589,6 @@
     </section>
 
     <!--EMPEZAMOS KH3-->
-
     <section id="KH3" aria-labelledby="titulo-kh3">
       <header id="cabecera-kh3">
         <h2 id="titulo-kh3">Kingdom Hearts III</h2>
@@ -824,130 +811,108 @@
     </section>
 
     <!--Pasamos a hacer el KH3D-->
-
     <section id="DDD" aria-labelledby="titulo-ddd">
       <header id="cabecera-ddd">
         <h2 id="titulo-ddd">Kingdom Hearts Dream Drop Distance</h2>
-        <span id="etiqueta-ddd">KH3D</span>
+        <span id="etiqueta-ddd">KH 3D</span>
       </header>
 
       <ul id="rejilla-ddd">
         <li>
           <article id="tarjeta-ddd-guardian-bell" aria-labelledby="nombre-ddd-guardian-bell">
             <figure id="figura-ddd-guardian-bell">
-              <img
-                id="img-ddd-guardian-bell"
-                src="assets/Guardian_Bell_KHDD.png"
-                alt="Llave Espada Guardian Bell de Kingdom Hearts 3D"
-                loading="lazy"
-              />
+              <img id="img-ddd-guardian-bell" src="assets/Guardian_Bell_KHDD.png"
+                alt="Llave Espada Guardian Bell de Kingdom Hearts 3D" loading="lazy" />
               <figcaption id="origen-ddd-guardian-bell">DDD · Ciudad de Paso</figcaption>
             </figure>
             <h3 id="nombre-ddd-guardian-bell">Guardian Bell</h3>
             <p id="desc-ddd-guardian-bell">Se obtiene en los primeros compases de Ciudad de Paso.</p>
-            <p id="detalle-ddd-guardian-bell"><strong>Detalles:</strong> perfil equilibrado para abrir combos y fluidez de movimiento.</p>
+            <p id="detalle-ddd-guardian-bell"><strong>Detalles:</strong> perfil equilibrado para abrir combos y fluidez
+              de movimiento.</p>
           </article>
         </li>
 
         <li>
           <article id="tarjeta-ddd-engranaje-de-noria" aria-labelledby="nombre-ddd-engranaje-de-noria">
             <figure id="figura-ddd-engranaje-de-noria">
-              <img
-                id="img-ddd-engranaje-de-noria"
-                src="assets/Engranaje_de_Noria_KH3D.png"
-                alt="Llave Espada Engranaje de Noria de Kingdom Hearts 3D"
-                loading="lazy"
-              />
+              <img id="img-ddd-engranaje-de-noria" src="assets/Engranaje_de_Noria_KH3D.png"
+                alt="Llave Espada Engranaje de Noria de Kingdom Hearts 3D" loading="lazy" />
               <figcaption id="origen-ddd-engranaje-de-noria">DDD · La Red</figcaption>
             </figure>
             <h3 id="nombre-ddd-engranaje-de-noria">Engranaje de Noria</h3>
             <p id="desc-ddd-engranaje-de-noria">Al completar el tramo de La Red.</p>
-            <p id="detalle-ddd-engranaje-de-noria"><strong>Detalles:</strong> buena respuesta en remates y presión contra grupos.</p>
+            <p id="detalle-ddd-engranaje-de-noria"><strong>Detalles:</strong> buena respuesta en remates y presión
+              contra grupos.</p>
           </article>
         </li>
 
         <li>
           <article id="tarjeta-ddd-contrapunto" aria-labelledby="nombre-ddd-contrapunto">
             <figure id="figura-ddd-contrapunto">
-              <img
-                id="img-ddd-contrapunto"
-                src="assets/Contrapunto_KHDD.png"
-                alt="Llave Espada Contrapunto de Kingdom Hearts 3D"
-                loading="lazy"
-              />
+              <img id="img-ddd-contrapunto" src="assets/Contrapunto_KHDD.png"
+                alt="Llave Espada Contrapunto de Kingdom Hearts 3D" loading="lazy" />
               <figcaption id="origen-ddd-contrapunto">DDD · La Cité des Cloches</figcaption>
             </figure>
             <h3 id="nombre-ddd-contrapunto">Contrapunto</h3>
             <p id="desc-ddd-contrapunto">Al completar La Cité des Cloches.</p>
-            <p id="detalle-ddd-contrapunto"><strong>Detalles:</strong> enfoque ágil con apoyo a combos aéreos y transiciones.</p>
+            <p id="detalle-ddd-contrapunto"><strong>Detalles:</strong> enfoque ágil con apoyo a combos aéreos y
+              transiciones.</p>
           </article>
         </li>
 
         <li>
           <article id="tarjeta-ddd-furia-oceanica" aria-labelledby="nombre-ddd-furia-oceanica">
             <figure id="figura-ddd-furia-oceanica">
-              <img
-                id="img-ddd-furia-oceanica"
-                src="assets/Furia_Oceanica_KH3D.png"
-                alt="Llave Espada Furia Oceánica de Kingdom Hearts 3D"
-                loading="lazy"
-              />
+              <img id="img-ddd-furia-oceanica" src="assets/Furia_Oceanica_KH3D.png"
+                alt="Llave Espada Furia Oceánica de Kingdom Hearts 3D" loading="lazy" />
               <figcaption id="origen-ddd-furia-oceanica">DDD · Prankster's Paradise</figcaption>
             </figure>
             <h3 id="nombre-ddd-furia-oceanica">Furia Oceánica</h3>
             <p id="desc-ddd-furia-oceanica">Al completar Prankster's Paradise.</p>
-            <p id="detalle-ddd-furia-oceanica"><strong>Detalles:</strong> potencia el juego elemental acuático y el control de espacio.</p>
+            <p id="detalle-ddd-furia-oceanica"><strong>Detalles:</strong> potencia el juego elemental acuático y el
+              control de espacio.</p>
           </article>
         </li>
 
         <li>
           <article id="tarjeta-ddd-skull-noise" aria-labelledby="nombre-ddd-skull-noise">
             <figure id="figura-ddd-skull-noise">
-              <img
-                id="img-ddd-skull-noise"
-                src="assets/Skull_Noise_KHDD.png"
-                alt="Llave Espada Skull Noise de Kingdom Hearts 3D"
-                loading="lazy"
-              />
+              <img id="img-ddd-skull-noise" src="assets/Skull_Noise_KHDD.png"
+                alt="Llave Espada Skull Noise de Kingdom Hearts 3D" loading="lazy" />
               <figcaption id="origen-ddd-skull-noise">DDD · País de los Mosqueteros</figcaption>
             </figure>
             <h3 id="nombre-ddd-skull-noise">Skull Noise</h3>
             <p id="desc-ddd-skull-noise">Al completar el País de los Mosqueteros.</p>
-            <p id="detalle-ddd-skull-noise"><strong>Detalles:</strong> empuje físico notable para encadenar golpes en el tramo medio.</p>
+            <p id="detalle-ddd-skull-noise"><strong>Detalles:</strong> empuje físico notable para encadenar golpes en el
+              tramo medio.</p>
           </article>
         </li>
 
         <li>
           <article id="tarjeta-ddd-dual-disc" aria-labelledby="nombre-ddd-dual-disc">
             <figure id="figura-ddd-dual-disc">
-              <img
-                id="img-ddd-dual-disc"
-                src="assets/Dual_Disc_KHDD.png"
-                alt="Llave Espada Dual Disc de Kingdom Hearts 3D"
-                loading="lazy"
-              />
+              <img id="img-ddd-dual-disc" src="assets/Dual_Disc_KHDD.png"
+                alt="Llave Espada Dual Disc de Kingdom Hearts 3D" loading="lazy" />
               <figcaption id="origen-ddd-dual-disc">DDD · Sinfonía del Caos</figcaption>
             </figure>
             <h3 id="nombre-ddd-dual-disc">Dual Disc</h3>
             <p id="desc-ddd-dual-disc">Al completar Sinfonía del Caos.</p>
-            <p id="detalle-ddd-dual-disc"><strong>Detalles:</strong> ritmo ofensivo muy constante para duelos y cambios de objetivo.</p>
+            <p id="detalle-ddd-dual-disc"><strong>Detalles:</strong> ritmo ofensivo muy constante para duelos y cambios
+              de objetivo.</p>
           </article>
         </li>
 
         <li>
           <article id="tarjeta-ddd-all-for-one" aria-labelledby="nombre-ddd-all-for-one">
             <figure id="figura-ddd-all-for-one">
-              <img
-                id="img-ddd-all-for-one"
-                src="assets/Todos_Para_Uno_KH3D.png"
-                alt="Llave Espada Todos Para Uno de Kingdom Hearts 3D"
-                loading="lazy"
-              />
+              <img id="img-ddd-all-for-one" src="assets/Todos_Para_Uno_KH3D.png"
+                alt="Llave Espada Todos Para Uno de Kingdom Hearts 3D" loading="lazy" />
               <figcaption id="origen-ddd-all-for-one">DDD · El Mundo Inexistente</figcaption>
             </figure>
             <h3 id="nombre-ddd-all-for-one">Todos Para Uno</h3>
             <p id="desc-ddd-all-for-one">Al avanzar en el tramo final de El Mundo Inexistente.</p>
-            <p id="detalle-ddd-all-for-one"><strong>Detalles:</strong> golpe contundente para el cierre de la historia.</p>
+            <p id="detalle-ddd-all-for-one"><strong>Detalles:</strong> golpe contundente para el cierre de la historia.
+            </p>
           </article>
         </li>
       </ul>
@@ -959,29 +924,22 @@
           <li>
             <article id="tarjeta-ddd-dulces-suenos" aria-labelledby="nombre-ddd-dulces-suenos">
               <figure id="figura-ddd-dulces-suenos">
-                <img
-                  id="img-ddd-dulces-suenos"
-                  src="assets/Dulces_Sueños_KHDD.png"
-                  alt="Llave Espada Dulces Sueños de Kingdom Hearts 3D"
-                  loading="lazy"
-                />
+                <img id="img-ddd-dulces-suenos" src="assets/Dulces_Sueños_KHDD.png"
+                  alt="Llave Espada Dulces Sueños de Kingdom Hearts 3D" loading="lazy" />
                 <figcaption id="origen-ddd-dulces-suenos">DDD · Atrapasueños / Especial</figcaption>
               </figure>
               <h4 id="nombre-ddd-dulces-suenos">Dulces Sueños</h4>
               <p id="desc-ddd-dulces-suenos">Llave vinculada a recompensas especiales y vínculo con Atrapasueños.</p>
-              <p id="detalle-ddd-dulces-suenos"><strong>Detalles:</strong> orientada a utilidad, soporte y bonificaciones de equipo.</p>
+              <p id="detalle-ddd-dulces-suenos"><strong>Detalles:</strong> orientada a utilidad, soporte y
+                bonificaciones de equipo.</p>
             </article>
           </li>
 
           <li>
             <article id="tarjeta-ddd-nocaut" aria-labelledby="nombre-ddd-nocaut">
               <figure id="figura-ddd-nocaut">
-                <img
-                  id="img-ddd-nocaut"
-                  src="assets/Nocaut_KHDD.png"
-                  alt="Llave Espada Nocaut de Kingdom Hearts 3D"
-                  loading="lazy"
-                />
+                <img id="img-ddd-nocaut" src="assets/Nocaut_KHDD.png" alt="Llave Espada Nocaut de Kingdom Hearts 3D"
+                  loading="lazy" />
                 <figcaption id="origen-ddd-nocaut">DDD · Desafíos / Especial</figcaption>
               </figure>
               <h4 id="nombre-ddd-nocaut">Nocaut</h4>
@@ -993,12 +951,8 @@
           <li>
             <article id="tarjeta-ddd-ala-de-descenso" aria-labelledby="nombre-ddd-ala-de-descenso">
               <figure id="figura-ddd-ala-de-descenso">
-                <img
-                  id="img-ddd-ala-de-descenso"
-                  src="assets/Ala_de_Descenso_KHDD.png"
-                  alt="Llave Espada Ala de Descenso de Kingdom Hearts 3D"
-                  loading="lazy"
-                />
+                <img id="img-ddd-ala-de-descenso" src="assets/Ala_de_Descenso_KHDD.png"
+                  alt="Llave Espada Ala de Descenso de Kingdom Hearts 3D" loading="lazy" />
                 <figcaption id="origen-ddd-ala-de-descenso">DDD · Pruebas tardías</figcaption>
               </figure>
               <h4 id="nombre-ddd-ala-de-descenso">Ala de Descenso</h4>
@@ -1010,51 +964,433 @@
           <li>
             <article id="tarjeta-ddd-unbound" aria-labelledby="nombre-ddd-unbound">
               <figure id="figura-ddd-unbound">
-                <img
-                  id="img-ddd-unbound"
-                  src="assets/Unbound_KHDD.png"
-                  alt="Llave Espada Unbound de Kingdom Hearts 3D"
-                  loading="lazy"
-                />
+                <img id="img-ddd-unbound" src="assets/Unbound_KHDD.png" alt="Llave Espada Unbound de Kingdom Hearts 3D"
+                  loading="lazy" />
                 <figcaption id="origen-ddd-unbound">DDD · Postgame / Desafíos</figcaption>
               </figure>
               <h4 id="nombre-ddd-unbound">Unbound</h4>
               <p id="desc-ddd-unbound">Recompensa de postgame vinculada a los portales especiales.</p>
-              <p id="detalle-ddd-unbound"><strong>Detalles:</strong> alto rendimiento en remates y combates exigentes.</p>
+              <p id="detalle-ddd-unbound"><strong>Detalles:</strong> alto rendimiento en remates y combates exigentes.
+              </p>
             </article>
           </li>
 
           <li>
             <article id="tarjeta-ddd-end-of-pain" aria-labelledby="nombre-ddd-end-of-pain">
               <figure id="figura-ddd-end-of-pain">
-                <img
-                  id="img-ddd-end-of-pain"
-                  src="assets/End_of_Pain_KHDD.png"
-                  alt="Llave Espada End of Pain de Kingdom Hearts 3D"
-                  loading="lazy"
-                />
+                <img id="img-ddd-end-of-pain" src="assets/End_of_Pain_KHDD.png"
+                  alt="Llave Espada End of Pain de Kingdom Hearts 3D" loading="lazy" />
                 <figcaption id="origen-ddd-end-of-pain">DDD · Postgame / Desafíos</figcaption>
               </figure>
               <h4 id="nombre-ddd-end-of-pain">End of Pain</h4>
               <p id="desc-ddd-end-of-pain">Llave tardía orientada a daño directo y cierre de contenido.</p>
-              <p id="detalle-ddd-end-of-pain"><strong>Detalles:</strong> pegada elevada para jefes opcionales del endgame.</p>
+              <p id="detalle-ddd-end-of-pain"><strong>Detalles:</strong> pegada elevada para jefes opcionales del
+                endgame.</p>
             </article>
           </li>
         </ul>
       </section>
     </section>
 
+    <!--Aqui empieza BBS-->
+    <section id="BBS" aria-labelledby="titulo-bbs">
+      <header id="cabecera-bbs">
+        <h2 id="titulo-bbs">Kingdom Hearts Birth by Sleep </h2>
+        <nav id="filtro-bbs" aria-label="Filtrar personajes de Birth by Sleep">
+          <input type="checkbox" id="toggle-filtros-bbs" hidden />
+          <label for="toggle-filtros-bbs" id="etiqueta-toggle-filtros-bbs">
+            <span class="icono-estrella" aria-hidden="true">✦</span>
+          </label>
+          <a id="filtro-bbs-aqua" class="filtro-bbs" href="#pj-aqua">Aqua</a>
+          <a id="filtro-bbs-terra" class="filtro-bbs" href="#pj-terra">Terra</a>
+          <a id="filtro-bbs-ventus" class="filtro-bbs" href="#pj-ventus">Ventus</a>
+        </nav>
 
+        <span id="etiqueta-bbs">KH BBS</span>
+      </header>
 
+      <ul id="rejilla-bbs">
+        <li>
+          <article id="tarjeta-bbs-galon-de-heroe" aria-labelledby="nombre-bbs-galon-de-heroe">
+            <figure id="figura-bbs-galon-de-heroe">
+              <img id="img-bbs-galon-de-heroe" src="assets/Galon_de_Heroe_BBS_resultado.png"
+                alt="Llave Espada Galón de Héroe de Kingdom Hearts Birth by Sleep" loading="lazy" />
+              <figcaption id="origen-bbs-galon-de-heroe">BBS · Coliseo del Olimpo</figcaption>
+            </figure>
+            <h3 id="nombre-bbs-galon-de-heroe">Galón de Héroe</h3>
+            <p id="desc-bbs-galon-de-heroe">Se obtiene al completar el tramo del Coliseo del Olimpo.</p>
+            <p id="detalle-bbs-galon-de-heroe"><strong>Detalles:</strong> buen equilibrio físico para los primeros
+              compases de la ruta.</p>
+          </article>
+        </li>
 
+        <li>
+          <article id="tarjeta-bbs-petalo-de-hada" aria-labelledby="nombre-bbs-petalo-de-hada">
+            <figure id="figura-bbs-petalo-de-hada">
+              <img id="img-bbs-petalo-de-hada" src="assets/Petalo_de_Hada_BSS_resultado.png"
+                alt="Llave Espada Pétalo de Hada de Kingdom Hearts Birth by Sleep" loading="lazy" />
+              <figcaption id="origen-bbs-petalo-de-hada">BBS · Bosque de los Enanitos</figcaption>
+            </figure>
+            <h3 id="nombre-bbs-petalo-de-hada">Pétalo de Hada</h3>
+            <p id="desc-bbs-petalo-de-hada">Recompensa al cerrar el episodio del Bosque de los Enanitos.</p>
+            <p id="detalle-bbs-petalo-de-hada"><strong>Detalles:</strong> enfoque de apoyo mágico y ritmo ágil para
+              hechizos.</p>
+          </article>
+        </li>
 
+        <li>
+          <article id="tarjeta-bbs-dulce-sorpresa" aria-labelledby="nombre-bbs-dulce-sorpresa">
+            <figure id="figura-bbs-dulce-sorpresa">
+              <img id="img-bbs-dulce-sorpresa" src="assets/Dulce_Sorpresa_BBS_resultado.png"
+                alt="Llave Espada Dulce Sorpresa de Kingdom Hearts Birth by Sleep" loading="lazy" />
+              <figcaption id="origen-bbs-dulce-sorpresa">BBS · Castillo de los Sueños</figcaption>
+            </figure>
+            <h3 id="nombre-bbs-dulce-sorpresa">Dulce Sorpresa</h3>
+            <p id="desc-bbs-dulce-sorpresa">Se consigue al completar el Castillo de los Sueños.</p>
+            <p id="detalle-bbs-dulce-sorpresa"><strong>Detalles:</strong> útil para combos cortos y recolección en
+              tramos intermedios.</p>
+          </article>
+        </li>
 
+        <li>
+          <article id="tarjeta-bbs-hiperpropulsor" aria-labelledby="nombre-bbs-hiperpropulsor">
+            <figure id="figura-bbs-hiperpropulsor">
+              <img id="img-bbs-hiperpropulsor" src="assets/Hiperpropulsor_BBS_resultado.png"
+                alt="Llave Espada Hiperpropulsor de Kingdom Hearts Birth by Sleep" loading="lazy" />
+              <figcaption id="origen-bbs-hiperpropulsor">BBS · Espacio Profundo</figcaption>
+            </figure>
+            <h3 id="nombre-bbs-hiperpropulsor">Hiperpropulsor</h3>
+            <p id="desc-bbs-hiperpropulsor">Al superar el episodio de Espacio Profundo.</p>
+            <p id="detalle-bbs-hiperpropulsor"><strong>Detalles:</strong> favorece la movilidad y los remates rápidos en
+              grupos.</p>
+          </article>
+        </li>
 
+        <li>
+          <article id="tarjeta-bbs-linea-de-meta" aria-labelledby="nombre-bbs-linea-de-meta">
+            <figure id="figura-bbs-linea-de-meta">
+              <img id="img-bbs-linea-de-meta" src="assets/Linea_de_Meta_BBS_resultado.png"
+                alt="Llave Espada Línea de Meta de Kingdom Hearts Birth by Sleep" loading="lazy" />
+              <figcaption id="origen-bbs-linea-de-meta">BBS · Circuito de Choque</figcaption>
+            </figure>
+            <h3 id="nombre-bbs-linea-de-meta">Línea de Meta</h3>
+            <p id="desc-bbs-linea-de-meta">Vinculada al avance en el Circuito de Choque / pruebas de velocidad.</p>
+            <p id="detalle-bbs-linea-de-meta"><strong>Detalles:</strong> empuje constante para encadenar golpes y
+              comandos.</p>
+          </article>
+        </li>
 
-    </main>
+        <li>
+          <article id="tarjeta-bbs-tesoro-oculto" aria-labelledby="nombre-bbs-tesoro-oculto">
+            <figure id="figura-bbs-tesoro-oculto">
+              <img id="img-bbs-tesoro-oculto" src="assets/Tesoro_Oculto_BSS_resultado.png"
+                alt="Llave Espada Tesoro Oculto de Kingdom Hearts Birth by Sleep" loading="lazy" />
+              <figcaption id="origen-bbs-tesoro-oculto">BBS · País de Nunca Jamás</figcaption>
+            </figure>
+            <h3 id="nombre-bbs-tesoro-oculto">Tesoro Oculto</h3>
+            <p id="desc-bbs-tesoro-oculto">Al completar el tramo del País de Nunca Jamás.</p>
+            <p id="detalle-bbs-tesoro-oculto"><strong>Detalles:</strong> alternativa equilibrada con buen alcance en el
+              tramo avanzado.</p>
+          </article>
+        </li>
+
+        <li>
+          <article id="tarjeta-bbs-quid-vacuo" aria-labelledby="nombre-bbs-quid-vacuo">
+            <figure id="figura-bbs-quid-vacuo">
+              <img id="img-bbs-quid-vacuo" src="assets/Quid_Vacuo_Bss_resultado.png"
+                alt="Llave Espada Quid Vacuo de Kingdom Hearts Birth by Sleep" loading="lazy" />
+              <figcaption id="origen-bbs-quid-vacuo">BBS · Cementerio de Llaves Espada</figcaption>
+            </figure>
+            <h3 id="nombre-bbs-quid-vacuo">Quid Vacuo</h3>
+            <p id="desc-bbs-quid-vacuo">Ligada al tramo tardío del Cementerio de Llaves Espada.</p>
+            <p id="detalle-bbs-quid-vacuo"><strong>Detalles:</strong> perfil ofensivo marcado para duelos exigentes.</p>
+          </article>
+        </li>
+
+        <li>
+          <article id="tarjeta-bbs-ultimo-tanido" aria-labelledby="nombre-bbs-ultimo-tanido">
+            <figure id="figura-bbs-ultimo-tanido">
+              <img id="img-bbs-ultimo-tanido" src="assets/Ultimo_Tañido_BSS_resultado.png"
+                alt="Llave Espada Último Tañido de Kingdom Hearts Birth by Sleep" loading="lazy" />
+              <figcaption id="origen-bbs-ultimo-tanido">BBS · Final Episode / Tramo final</figcaption>
+            </figure>
+            <h3 id="nombre-bbs-ultimo-tanido">Último Tañido</h3>
+            <p id="desc-bbs-ultimo-tanido">Recompensa de recta final vinculada al cierre de historia.</p>
+            <p id="detalle-bbs-ultimo-tanido"><strong>Detalles:</strong> gran potencia mágica y física para jefes
+              finales.</p>
+          </article>
+        </li>
+
+        <li>
+          <article id="tarjeta-bbs-lucero-feerico" aria-labelledby="nombre-bbs-lucero-feerico">
+            <figure id="figura-bbs-lucero-feerico">
+              <img id="img-bbs-lucero-feerico" src="assets/Lucero_feerico_BBS_resultado.png"
+                alt="Llave Espada Lucero Feérico de Kingdom Hearts Birth by Sleep" loading="lazy" />
+              <figcaption id="origen-bbs-lucero-feerico">BBS · Retos / Postgame</figcaption>
+            </figure>
+            <h3 id="nombre-bbs-lucero-feerico">Lucero Feérico</h3>
+            <p id="desc-bbs-lucero-feerico">Llave secundaria de pruebas y contenido opcional avanzado.</p>
+            <p id="detalle-bbs-lucero-feerico"><strong>Detalles:</strong> muy sólida para remates y limpieza en
+              postgame.</p>
+          </article>
+        </li>
+
+        <li>
+          <article id="tarjeta-bbs-innomita" aria-labelledby="nombre-bbs-innomita">
+            <figure id="figura-bbs-innomita">
+              <img id="img-bbs-innomita" src="assets/Innomita_BBS_resultado.png"
+                alt="Llave Espada Innómita de Kingdom Hearts Birth by Sleep" loading="lazy" />
+              <figcaption id="origen-bbs-innomita">BBS · Postgame / Desafíos</figcaption>
+            </figure>
+            <h3 id="nombre-bbs-innomita">Innómita</h3>
+            <p id="desc-bbs-innomita">Recompensa tardía para los enfrentamientos más duros de BBS.</p>
+            <p id="detalle-bbs-innomita"><strong>Detalles:</strong> máxima exigencia ofensiva para cerrar el endgame.
+            </p>
+          </article>
+        </li>
+      </ul>
+
+      <section id="pj-aqua" aria-labelledby="titulo-bbs-aqua-exclusivas">
+        <header id="subcabecera-aqua">
+          <h4 id="titulo-bbs-aqua-exclusivas">Llaves Espada exclusivas · Aqua</h4>
+          <span id="subetiqueta-aqua">Ruta y postgame</span>
+        </header>
+
+        <aside id="ficha-aqua" aria-label="Ficha de Aqua">
+          <figure id="figura-pj-aqua">
+            <img id="Aqua" src="assets/Aqua/Aqua_resultado.png" alt="Aqua en Kingdom Hearts Birth by Sleep"
+              loading="lazy" />
+          </figure>
+          <p id="desc-pj-aqua">Especialista en magia, barreras y control elemental.</p>
+        </aside>
+
+        <ul id="rejilla-bbs-aqua">
+          <li>
+            <article id="tarjeta-bbs-aqua-aguacero" aria-labelledby="nombre-tarjeta-aqua-aguacero">
+              <figure>
+                <img id="img-bbs-aqua-aguacero" src="assets/Aqua/Aguacero_Aqua_resultado.png"
+                  alt="Llave Espada Aguacero exclusiva de Aqua" loading="lazy" />
+                <figcaption id="origen-bbs-aqua-aguacero">BBS · Tramo inicial</figcaption>
+              </figure>
+              <h5 id="nombre-tarjeta-aqua-aguacero">Aguacero</h5>
+              <p id="desc-bbs-aqua-aguacero">Arma inicial exclusiva de Aqua en los primeros compases de su historia.</p>
+              <p id="detalle-bbs-aqua-aguacero"><strong>Detalles:</strong> equilibrio base para abrir combos y lanzar
+                hechizos sin perder ritmo.</p>
+            </article>
+          </li>
+
+          <li>
+            <article id="tarjeta-bbs-aqua-stormfall" aria-labelledby="nombre-tarjeta-aqua-stormfall">
+              <figure>
+                <img id="img-bbs-aqua-stormfall" src="assets/Aqua/Stormfall_Aqua_resultado.png"
+                  alt="Llave Espada Stormfall exclusiva de Aqua" loading="lazy" />
+                <figcaption id="origen-bbs-aqua-stormfall">BBS · Tramo medio</figcaption>
+              </figure>
+              <h5 id="nombre-tarjeta-aqua-stormfall">Stormfall</h5>
+              <p id="desc-bbs-aqua-stormfall">Evolución exclusiva de Aqua en la recta media de su campaña.</p>
+              <p id="detalle-bbs-aqua-stormfall"><strong>Detalles:</strong> sube el empuje físico y mantiene buena
+                respuesta mágica para grupos.</p>
+            </article>
+          </li>
+
+          <li>
+            <article id="tarjeta-bbs-aqua-fulgor-impasible" aria-labelledby="nombre-tarjeta-aqua-fulgor-impasible">
+              <figure>
+                <img id="img-bbs-aqua-fulgor-impasible" src="assets/Aqua/Fulgor_Impasible_Aqua_resultado.png"
+                  alt="Llave Espada Fulgor Impasible exclusiva de Aqua" loading="lazy" />
+                <figcaption id="origen-bbs-aqua-fulgor-impasible">BBS · Final / Extra</figcaption>
+              </figure>
+              <h5 id="nombre-tarjeta-aqua-fulgor-impasible">Fulgor Impasible</h5>
+              <p id="desc-bbs-aqua-fulgor-impasible">Llave exclusiva tardía vinculada al cierre de la ruta de Aqua.</p>
+              <p id="detalle-bbs-aqua-fulgor-impasible"><strong>Detalles:</strong> gran peso mágico y control de área
+                para enfrentamientos avanzados.</p>
+            </article>
+          </li>
+
+          <li>
+            <article id="tarjeta-bbs-aqua-salva-del-maestro" aria-labelledby="nombre-tarjeta-aqua-salva-del-maestro">
+              <figure>
+                <img id="img-bbs-aqua-salva-del-maestro" src="assets/Aqua/Salva_del_Maestro_Aqua_resultado.png"
+                  alt="Llave Espada Salva del Maestro exclusiva de Aqua" loading="lazy" />
+                <figcaption id="origen-bbs-aqua-salva-del-maestro">BBS · Episodio Final</figcaption>
+              </figure>
+              <h5 id="nombre-tarjeta-aqua-salva-del-maestro">Salva del Maestro</h5>
+              <p id="desc-bbs-aqua-salva-del-maestro">Llave exclusiva de Aqua ligada al tramo final / heredada de
+                Eraqus.</p>
+              <p id="detalle-bbs-aqua-salva-del-maestro"><strong>Detalles:</strong> perfil muy sólido para el cierre de
+                historia y duelos de alta exigencia.</p>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section id="pj-terra" aria-labelledby="titulo-bbs-terra-exclusivas">
+        <header id="subcabecera-terra">
+          <h4 id="titulo-bbs-terra-exclusivas">Llaves Espada exclusivas · Terra</h4>
+          <span id="subetiqueta-terra">Ruta y postgame</span>
+        </header>
+
+        <aside id="ficha-terra" aria-label="Ficha de Terra">
+          <figure id="figura-pj-terra">
+            <img id="Terra" src="assets/Terra/Terra_resultado.png" alt="Terra en Kingdom Hearts Birth by Sleep"
+              loading="lazy" />
+          </figure>
+          <p id="desc-pj-terra">Enfoque físico pesado, combos amplios y control de guardia.</p>
+        </aside>
+
+        <ul id="rejilla-bbs-terra">
+          <li>
+            <article id="tarjeta-bbs-terra-teluria" aria-labelledby="nombre-tarjeta-terra-teluria">
+              <figure>
+                <img id="img-bbs-terra-teluria" src="assets/Terra/Teluria_Terra_resultado.png"
+                  alt="Llave Espada Teluria exclusiva de Terra" loading="lazy" />
+                <figcaption id="origen-bbs-terra-teluria">BBS · Terra · Tramo inicial</figcaption>
+              </figure>
+              <h5 id="nombre-tarjeta-terra-teluria">Teluria</h5>
+              <p id="desc-bbs-terra-teluria">Arma inicial exclusiva de Terra en los primeros compases de su campaña.</p>
+              <p id="detalle-bbs-terra-teluria"><strong>Detalles:</strong> base sólida para golpes directos y presión
+                frontal.</p>
+            </article>
+          </li>
+
+          <li>
+            <article id="tarjeta-bbs-terra-postrimeria" aria-labelledby="nombre-tarjeta-terra-postrimeria">
+              <figure>
+                <img id="img-bbs-terra-postrimeria" src="assets/Terra/Postrimeria_Terra_resultado.png"
+                  alt="Llave Espada Postrimería exclusiva de Terra" loading="lazy" />
+                <figcaption id="origen-bbs-terra-postrimeria">BBS · Terra · Tramo medio</figcaption>
+              </figure>
+              <h5 id="nombre-tarjeta-terra-postrimeria">Postrimería</h5>
+              <p id="desc-bbs-terra-postrimeria">Evolución exclusiva de Terra en el tramo intermedio de su historia.</p>
+              <p id="detalle-bbs-terra-postrimeria"><strong>Detalles:</strong> refuerza el daño físico y el alcance de
+                los remates.</p>
+            </article>
+          </li>
+
+          <li>
+            <article id="tarjeta-bbs-terra-caotica" aria-labelledby="nombre-tarjeta-terra-caotica">
+              <figure>
+                <img id="img-bbs-terra-caotica" src="assets/Terra/Caotica_Terra_resultado.png"
+                  alt="Llave Espada Caótica exclusiva de Terra" loading="lazy" />
+                <figcaption id="origen-bbs-terra-caotica">BBS · Terra · Final / Extra</figcaption>
+              </figure>
+              <h5 id="nombre-tarjeta-terra-caotica">Caótica</h5>
+              <p id="desc-bbs-terra-caotica">Llave exclusiva tardía vinculada a la recta final de Terra.</p>
+              <p id="detalle-bbs-terra-caotica"><strong>Detalles:</strong> pegada contundente para romper defensas y
+                limpiar oleadas.</p>
+            </article>
+          </li>
+
+          <li>
+            <article id="tarjeta-bbs-terra-mella-sombria" aria-labelledby="nombre-tarjeta-terra-mella-sombria">
+              <figure>
+                <img id="img-bbs-terra-mella-sombria" src="assets/Terra/Mella_Sombria_Terra_resultado.png"
+                  alt="Llave Espada Mella Sombría exclusiva de Terra" loading="lazy" />
+                <figcaption id="origen-bbs-terra-mella-sombria">BBS · Terra · Episodio Final / Oscuridad</figcaption>
+              </figure>
+              <h5 id="nombre-tarjeta-terra-mella-sombria">Mella Sombría</h5>
+              <p id="desc-bbs-terra-mella-sombria">Llave exclusiva asociada al cierre oscuro / tramo final de Terra.</p>
+              <p id="detalle-bbs-terra-mella-sombria"><strong>Detalles:</strong> máxima agresividad física para duelos
+                exigentes.</p>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section id="pj-ventus" aria-labelledby="titulo-bbs-ventus-exclusivas">
+        <header id="subcabecera-ventus">
+          <h4 id="titulo-bbs-ventus-exclusivas">Llaves Espada exclusivas · Ventus</h4>
+          <span id="subetiqueta-ventus">Ruta y postgame</span>
+        </header>
+
+        <aside id="ficha-ventus" aria-label="Ficha de Ventus">
+          <figure id="figura-pj-ventus">
+            <img id="Ventus" src="assets/ventus/Ventus_resultado.png" alt="Ventus en Kingdom Hearts Birth by Sleep"
+              loading="lazy" />
+          </figure>
+          <p id="desc-pj-ventus">Velocidad alta, combate aéreo y encadenado rápido de comandos.</p>
+        </aside>
+
+        <ul id="rejilla-bbs-ventus">
+          <li>
+            <article id="tarjeta-bbs-ventus-brisa-descarada" aria-labelledby="nombre-tarjeta-ventus-brisa-descarada">
+              <figure>
+                <img id="img-bbs-ventus-brisa-descarada" src="assets/ventus/Brisa_Descarada_Ventus_resultado.png"
+                  alt="Llave Espada Brisa Descarada exclusiva de Ventus" loading="lazy" />
+                <figcaption id="origen-bbs-ventus-brisa-descarada">BBS · Ventus · Tramo inicial</figcaption>
+              </figure>
+              <h5 id="nombre-tarjeta-ventus-brisa-descarada">Brisa Descarada</h5>
+              <p id="desc-bbs-ventus-brisa-descarada">Arma inicial exclusiva de Ventus en el arranque de su campaña.</p>
+              <p id="detalle-bbs-ventus-brisa-descarada"><strong>Detalles:</strong> cadencia ágil para enlazar golpes en
+                tierra y aire.</p>
+            </article>
+          </li>
+
+          <li>
+            <article id="tarjeta-bbs-ventus-llama-crepitante" aria-labelledby="nombre-tarjeta-ventus-llama-crepitante">
+              <figure>
+                <img id="img-bbs-ventus-llama-crepitante" src="assets/ventus/Llama_crepitante_Ventus_resultado.png"
+                  alt="Llave Espada Llama Crepitante exclusiva de Ventus" loading="lazy" />
+                <figcaption id="origen-bbs-ventus-llama-crepitante">BBS · Ventus · Tramo medio</figcaption>
+              </figure>
+              <h5 id="nombre-tarjeta-ventus-llama-crepitante">Llama Crepitante</h5>
+              <p id="desc-bbs-ventus-llama-crepitante">Llave exclusiva de Ventus para apretar el ritmo en el tramo
+                intermedio.</p>
+              <p id="detalle-bbs-ventus-llama-crepitante"><strong>Detalles:</strong> buena chispa ofensiva para combos
+                rápidos y grupos.</p>
+            </article>
+          </li>
+
+          <li>
+            <article id="tarjeta-bbs-ventus-evocacion" aria-labelledby="nombre-tarjeta-ventus-evocacion">
+              <figure>
+                <img id="img-bbs-ventus-evocacion" src="assets/ventus/Evocacion_Ventus_resultado.png"
+                  alt="Llave Espada Evocación exclusiva de Ventus" loading="lazy" />
+                <figcaption id="origen-bbs-ventus-evocacion">BBS · Ventus · Final / Extra</figcaption>
+              </figure>
+              <h5 id="nombre-tarjeta-ventus-evocacion">Evocación</h5>
+              <p id="desc-bbs-ventus-evocacion">Llave exclusiva tardía vinculada al cierre de la ruta de Ventus.</p>
+              <p id="detalle-bbs-ventus-evocacion"><strong>Detalles:</strong> remate muy limpio para jefes y tramos
+                exigentes.</p>
+            </article>
+          </li>
+        </ul>
+      </section>
+    </section>
+  </main>
+
+  <footer id="pie-pagina" aria-labelledby="titulo-footer">
+    <section id="footer-info">
+      <h2 id="titulo-footer">Archivo de Llaves Espada</h2>
+      <p id="footer-desc">
+        Guía visual y recopilación de Llaves Espada de la saga Kingdom Hearts. Proyecto personal de maquetación en
+        HTML y CSS.
+      </p>
+      <p id="footer-fuente">
+        Información de referencia:
+        <a id="footer-enlace-wiki" href="https://kingdomhearts.fandom.com/" target="_blank"
+          rel="noopener noreferrer">
+          Kingdom Hearts Wiki (Fandom)
+        </a>
+      </p>
+    </section>
+
+    <p id="footer-autor">
+      Creado por <strong id="footer-nombre-autor">Diego Ávila Guerrero</strong>
+    </p>
+
+    <p id="footer-redes">
+      Sígueme en
+      <a id="footer-enlace-instagram" href="https://www.instagram.com/leo12diego/" target="_blank"
+        rel="noopener noreferrer">
+        Instagram (@leo12diego)
+      </a>
+    </p>
+
+    <p id="footer-aviso">
+      Proyecto fan sin ánimo de lucro · Kingdom Hearts © Disney / Square Enix
+    </p>
+  </footer>
 </body>
 
 </html>
-
-
-<!---->
